@@ -18,7 +18,7 @@ const WeatherContainer = ({ units }: WeatherContainerProps) => {
 			onClick={() => open("https://es1228.github.io/OpenSky/")}
 		>
 			<img
-				src={`/WeatherIcons/${weatherData.currently.icon}.svg`}
+				src={`${import.meta.env.BASE_URL}/WeatherIcons/${weatherData.currently.icon}.svg`}
 				alt={weatherData.currently.summary}
 				className="h-5 w-5 md:h-10 md:w-10"
 			/>
